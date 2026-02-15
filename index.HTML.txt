@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>brian weru | E-Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>brian weru</h1>
+    <p>Diploma in Information Technology</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        I am a Diploma in Information Technology student at the TECHNICAL UNIVERSITY of Kenya.
+        I am passionate about networking, system support, and software development.
+        
+    </p>
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+    <ul>
+        <li>Computer Networking</li>
+        <li>HTML & CSS</li>
+        <li>Python Basics</li>
+        <li>Hardware Troubleshooting</li>
+        <li>Microsoft Office</li>
+    </ul>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+    <ul>
+        <li>Farm Activity Tracking System</li>
+        <li>Network Cable Termination Practice</li>
+        <li>Basic Website Design</li>
+    </ul>
+</section>
+
+<section id="education">
+    <h2>Education</h2>
+    <p><strong>Diploma in Information Technology</strong><br>
+       Cooperative University of Kenya (2024 – 2026)</p>
+
+    <p><strong>KCSE</strong><br>
+       Chania High School (2020 – 2023)</p>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <p>Phone: 0797853185</p>
+    <p>Email: wachirabrian41@gmail.com</p>
+    <p>GitHub: <a href="https://github.com/yourusername" target="_blank">github.com/yourusername</a></p>
+</section>
+
+<footer>
+    <p>© 2026 brian weru</p>
+</footer>
+
+</body>
+</html>

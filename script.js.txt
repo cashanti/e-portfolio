@@ -1,0 +1,46 @@
+// Smooth scrolling for navigation links
+document.querySelectorAll('nav a').forEach(link => {
+    link.addEventListener('click', function (e) {
+        e.preventDefault();
+        const targetId = this.getAttribute('href');
+        document.querySelector(targetId).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+
+// Welcome message
+window.addEventListener('load', () => {
+    console.log("Welcome to Brian Weru's E-Portfolio");
+});
+
+// Scroll to top button
+const topButton = document.createElement('button');
+topButton.innerText = '↑ Top';
+topButton.style.position = 'fixed';
+topButton.style.bottom = '20px';
+topButton.style.right = '20px';
+topButton.style.padding = '10px';
+topButton.style.border = 'none';
+topButton.style.borderRadius = '5px';
+topButton.style.background = '#1c7293';
+topButton.style.color = 'white';
+topButton.style.cursor = 'pointer';
+topButton.style.display = 'none';
+
+document.body.appendChild(topButton);
+
+window.addEventListener('scroll', () => {
+    if (window.scrollY > 200) {
+        topButton.style.display = 'block';
+    } else {
+        topButton.style.display = 'none';
+    }
+});
+
+topButton.addEventListener('click', () => {
+    window.scrollTo({
+        top: 0,
+        behavior: 'smooth'
+    });
+});
